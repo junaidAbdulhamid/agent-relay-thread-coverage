@@ -1,0 +1,39 @@
+{
+  "thread": "fictional-library-move",
+  "snapshot": "winter-plan",
+  "last_seen": 10,
+  "head": 15,
+  "pages": [
+    {
+      "thread": "fictional-library-move",
+      "snapshot": "winter-plan",
+      "events": [
+        {"seq": 11, "id": "m11", "body": "Printer moves to the reading room."},
+        {"seq": 12, "id": "m12", "body": "Put a sign on the old printer desk."}
+      ]
+    },
+    {
+      "thread": "fictional-library-move",
+      "snapshot": "winter-plan",
+      "events": [
+        {"seq": 12, "id": "m12", "body": "Put a sign on the old printer desk."},
+        {"seq": 14, "id": "m14", "body": "Install the sign Friday."},
+        {"seq": 15, "id": "m15", "body": "Confirm the move with the desk team."}
+      ]
+    },
+    {
+      "thread": "fictional-library-move",
+      "snapshot": "autumn-plan",
+      "events": [
+        {"seq": 13, "id": "m13", "body": "Install the sign beside the old printer."}
+      ]
+    },
+    {
+      "thread": "fictional-library-move",
+      "snapshot": "winter-plan",
+      "events": [
+        {"seq": 14, "id": "m14", "body": "Install the sign on Monday."}
+      ]
+    }
+  ]
+}
